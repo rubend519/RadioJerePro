@@ -2,8 +2,8 @@
   "_meta": {
     "version": "1.0",
     "description": "Radio Jere Pro â€” emisoras curadas Colombia",
-    "last_updated": "2026-11-27",
-    "total": 1633,
+    "last_updated": "2026-11-28",
+    "total": 1639,
     "maintainer": "Radio Jere Pro Admin"
   },
   "stations": [
@@ -19894,6 +19894,60 @@
       "country": "Colombia",
       "state": "Sin ciudad detectada",
       "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-865",
+      "name": "AnimePOP! Online RadioHarry Gregson‐Williams - Virtuous Mission",
+      "url": "https://animepop-radio.online:8000/radio.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-866",
+      "name": "ENC Radio (Nuevo Continente)Resumen NC",
+      "url": "http://99.198.110.162:7092/",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-867",
+      "name": "KantineraLa Sonora Matancera K",
+      "url": "https://estructuraweb.com.co:9000/live",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-868",
+      "name": "Kmusic RadioLa Sonora Matancera K",
+      "url": "https://virtual8.estructuraweb.com:8150/live",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-869",
+      "name": "La X Más MúsicaNew Kids on the Block - Hangin’ Tough",
+      "url": "https://s5.radio.co/s980fc5249/listen",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-870",
+      "name": "Radio Latina OnlineRichie Ray y Bobby Cruz - Ja La",
+      "url": "https://audioserverhd.com:8090/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Tunja",
       "favicon": ""
     }
   ]
