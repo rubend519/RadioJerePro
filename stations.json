@@ -2,8 +2,8 @@
   "_meta": {
     "version": "1.0",
     "description": "Radio Jere Pro â€” emisoras curadas Colombia",
-    "last_updated": "2026-11-28",
-    "total": 1639,
+    "last_updated": "2026-11-29",
+    "total": 1643,
     "maintainer": "Radio Jere Pro Admin"
   },
   "stations": [
@@ -19944,6 +19944,42 @@
     {
       "stationuuid": "co-870",
       "name": "Radio Latina OnlineRichie Ray y Bobby Cruz - Ja La",
+      "url": "https://audioserverhd.com:8090/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Tunja",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-871",
+      "name": "Emisora MarianaJOYAS COLOMBIANAS",
+      "url": "http://stream.zeno.fm/3rg36r3x81zuv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-872",
+      "name": "La X Más MúsicaMilli Vanilli - Girl You Know It’s True",
+      "url": "https://s5.radio.co/s980fc5249/listen",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-873",
+      "name": "RADIO PRINCIPIOS(✅BITE) - El cristiano y la IA: lo que nadie te dice sobre la inteligencia artificial",
+      "url": "https://stream.zeno.fm/2n2gnisptyltv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-874",
+      "name": "Radio Latina OnlineSandy & Papo - La movida",
       "url": "https://audioserverhd.com:8090/stream",
       "country": "Colombia",
       "state": "Sin ciudad detectada",
