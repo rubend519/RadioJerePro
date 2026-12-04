@@ -2,8 +2,8 @@
   "_meta": {
     "version": "1.0",
     "description": "Radio Jere Pro â€” emisoras curadas Colombia",
-    "last_updated": "2026-12-03",
-    "total": 1685,
+    "last_updated": "2026-12-04",
+    "total": 1688,
     "maintainer": "Radio Jere Pro Admin"
   },
   "stations": [
@@ -20362,6 +20362,33 @@
       "country": "Colombia",
       "state": "Sin ciudad detectada",
       "tags": "Ciudad: Barranquilla",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-917",
+      "name": "AnimePOP! Online RadioHideyuki Fukaswa - Shop PV BGM",
+      "url": "https://animepop-radio.online:8000/radio.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-918",
+      "name": "El Sol CaliAsoleate que te conviene",
+      "url": "https://tunein-live-f.cdnstream1.com/12450_96.mp3?aw_0_1st.skey=1796401823&lat=39.0469&lon=-77.4903&aw_0_1st.abtest=&aw_0_1st.stationId=s132610&aw_0_1st.premium=false&source=TuneIn&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g124&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2ces&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.affiliateIds=a38574%2ca39100%2ca40075%2ca40115&aw_0_1st.bandId=2&delivery=1",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "La FM / El Sol / La Mega / Radio Uno (ex-RCN)",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-919",
+      "name": "Radio Latina OnlineLa Mákina - Nadie se muere",
+      "url": "https://audioserverhd.com:8090/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Tunja",
       "favicon": ""
     }
   ]
