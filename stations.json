@@ -2,8 +2,8 @@
   "_meta": {
     "version": "1.0",
     "description": "Radio Jere Pro â€” emisoras curadas Colombia",
-    "last_updated": "2026-12-04",
-    "total": 1688,
+    "last_updated": "2026-12-05",
+    "total": 1691,
     "maintainer": "Radio Jere Pro Admin"
   },
   "stations": [
@@ -20385,6 +20385,33 @@
     {
       "stationuuid": "co-919",
       "name": "Radio Latina OnlineLa Mákina - Nadie se muere",
+      "url": "https://audioserverhd.com:8090/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Tunja",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-920",
+      "name": "AnimePOP! Online RadioASIAN KUNG-FU GENERATION - Skins",
+      "url": "https://animepop-radio.online:8000/radio.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-921",
+      "name": "La X Más MúsicaDe La A a La X",
+      "url": "https://s5.radio.co/s980fc5249/listen",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-922",
+      "name": "Radio Latina OnlineVíctor Manuelle, Wisin - Boogaloo Supreme",
       "url": "https://audioserverhd.com:8090/stream",
       "country": "Colombia",
       "state": "Sin ciudad detectada",
