@@ -2,8 +2,8 @@
   "_meta": {
     "version": "1.0",
     "description": "Radio Jere Pro â€” emisoras curadas Colombia",
-    "last_updated": "2026-12-05",
-    "total": 1691,
+    "last_updated": "2026-12-06",
+    "total": 1696,
     "maintainer": "Radio Jere Pro Admin"
   },
   "stations": [
@@ -20412,6 +20412,51 @@
     {
       "stationuuid": "co-922",
       "name": "Radio Latina OnlineVíctor Manuelle, Wisin - Boogaloo Supreme",
+      "url": "https://audioserverhd.com:8090/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Tunja",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-923",
+      "name": "AnimePOP! Online RadioThe Immortals - Techno Syndrome (Mortal Kombat)",
+      "url": "https://animepop-radio.online:8000/radio.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-924",
+      "name": "Carnavaleando RadioDomingos de Verbena",
+      "url": "https://us3.streamingpulse.com/ssl/7218",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Barranquilla",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-925",
+      "name": "La X Más MúsicaNicki Minaj - Anaconda",
+      "url": "https://s5.radio.co/s980fc5249/listen",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-926",
+      "name": "RADIO PRINCIPIOSMarcos Witt - Gloria!",
+      "url": "https://stream.zeno.fm/2n2gnisptyltv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-927",
+      "name": "Radio Latina OnlineSilvestre Dangond - Puro cuento (El dolor de cabeza)",
       "url": "https://audioserverhd.com:8090/stream",
       "country": "Colombia",
       "state": "Sin ciudad detectada",
