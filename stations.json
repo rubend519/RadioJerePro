@@ -2,8 +2,8 @@
   "_meta": {
     "version": "1.0",
     "description": "Radio Jere Pro â€” emisoras curadas Colombia",
-    "last_updated": "2026-12-06",
-    "total": 1696,
+    "last_updated": "2026-12-07",
+    "total": 1722,
     "maintainer": "Radio Jere Pro Admin"
   },
   "stations": [
@@ -20461,6 +20461,240 @@
       "country": "Colombia",
       "state": "Sin ciudad detectada",
       "tags": "Ciudad: Tunja",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-928",
+      "name": "ASLa milonga",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/AS_COLAAC.aac?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5NjY3NzY3NiwiaXNzIjoidGlzcnYifQ.EX2R-7OZLKSlp4t-0ue1C2kOfYLXVV0dXcrHqFwceu0",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-929",
+      "name": "AnimePOP! Online RadioDIR EN GREY - ゆらめき “S.N.Y. Mix”",
+      "url": "https://animepop-radio.online:8000/radio.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-930",
+      "name": "Caracol Radio BogotáLa Luciérnaga",
+      "url": "https://tunein-live-f.cdnstream1.com/4436_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5NjY3NzY2NCwiaXNzIjoidGlzcnYifQ.7A5hlV8jlxzRmMkagNIe3Wq_0wG5P_V6t8WZI9ADHSc&aw_0_1st.skey=1796677664&lat=39.0367&lon=-77.4209&aw_0_1st.abtest=&aw_0_1st.stationId=s16182&aw_0_1st.premium=false&source=TuneIn&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g255&aw_0_1st.class=talk&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2ces&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.programId=p127650&aw_0_1st.affiliateIds=a40115%2ca40084%2ca40075%2ca39100&aw_0_1st.bandId=2&delivery=1",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Caracol Radio / W Radio / Bésame / Tropicana / LOS40 / Radioacktiva",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-931",
+      "name": "Convocados radioUn nuevo amanecer para tu vida",
+      "url": "http://88.150.230.110:34500/",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-932",
+      "name": "Dix FMFan Hour",
+      "url": "https://radio25.virtualtronics.com/proxy/dixfm?mp=/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-933",
+      "name": "ENC Radio (Nuevo Continente)Magazín Llega La Tarde",
+      "url": "http://99.198.110.162:7092/",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-934",
+      "name": "Emisora Fusión RománticaLlegando a tu Corazón",
+      "url": "http://radio30.virtualtronics.com:8609",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-935",
+      "name": "Escenario RadioRadio Mecánica",
+      "url": "https://icecast.teveo.com.co/escenario",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-936",
+      "name": "ITSA RadioEl Show de la Salsa - Institucional",
+      "url": "http://itsaradio.itsa.edu.co:8000/ITSARadio106.6.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Barranquilla",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-937",
+      "name": "Kmusic RadioKallenatismo",
+      "url": "https://virtual8.estructuraweb.com:8150/live",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-938",
+      "name": "La Estacion MusicTop Ten",
+      "url": "http://stream.zeno.fm/t4ucv8abhv8uv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-939",
+      "name": "La Poderosa Radio Online 80s y 90sLo mejor de los 80s y 90s",
+      "url": "https://radios.lapoderosacpanel.com/listen/80sy90s/mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-940",
+      "name": "La Rompe StereoLa música de ayer, hoy y siempre",
+      "url": "https://play14.tikast.com:22025/",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-941",
+      "name": "La X Más MúsicaBilly Ray Cyrus - Achy Breaky Heart",
+      "url": "https://s5.radio.co/s980fc5249/listen",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-942",
+      "name": "LatinUrbanHipHop¡ La Revolución Del Rap Latino Online! 24/7+365",
+      "url": "http://stream.zeno.fm/f0pf8u4rbwzuv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-943",
+      "name": "RADIO GRACIA Y AMORUna radio que impactará tu vida",
+      "url": "http://stm.serverlive.stream:7020",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-944",
+      "name": "RADIO PRINCIPIOSAdrian Rogers - El amor que vale (✅EAQV)",
+      "url": "https://stream.zeno.fm/2n2gnisptyltv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-945",
+      "name": "Radio Latina OnlineKaleth Morales - Siete palabras",
+      "url": "https://audioserverhd.com:8090/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Tunja",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-946",
+      "name": "Radio Trans Mundial ColombiaEsperanza Al Alcance",
+      "url": "https://play14.tikast.com:22008/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-947",
+      "name": "Radioacktiva BogotáThe Rock Show",
+      "url": "https://playerservices.streamtheworld.com/pls/RADIO_ACTIVA.pls?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5NjY3NzY1NywiaXNzIjoidGlzcnYifQ.3EGtNLyo5Q1ptXCbQADj6drLQB5vISGGS_vEb2f97Oc",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Caracol Radio / W Radio / Bésame / Tropicana / LOS40 / Radioacktiva",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-948",
+      "name": "Super HitsSuper Hits from Pop, Rock, Techno, New Age, Soundtracks",
+      "url": "https://treatments-steven-discussed-lexington.trycloudflare.com/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-949",
+      "name": "TU RADIO FM WEBEl Recochón",
+      "url": "https://stream.zeno.fm/ub471yfuv38uv.m3u",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Barranquilla",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-950",
+      "name": "Ttifany Queen RadioEspacio Publicitario",
+      "url": "https://estructuraweb.com.co:9111/live",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-951",
+      "name": "TvGracia RadioBogota, Colombia",
+      "url": "https://play8.tikast.com/proxy/pocazo?mp=/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-952",
+      "name": "Unity Sound System RadioComunicación alternativa, otras formas de informar.",
+      "url": "http://radio45.virtualtronics.com:8041/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-953",
+      "name": "WOR FM Croosover BogotaLa radio que nunca duerme",
+      "url": "http://stream.zeno.fm/um30vzk214zuv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
       "favicon": ""
     }
   ]
