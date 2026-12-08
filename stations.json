@@ -2,8 +2,8 @@
   "_meta": {
     "version": "1.0",
     "description": "Radio Jere Pro â€” emisoras curadas Colombia",
-    "last_updated": "2026-12-07",
-    "total": 1722,
+    "last_updated": "2026-12-08",
+    "total": 1736,
     "maintainer": "Radio Jere Pro Admin"
   },
   "stations": [
@@ -20692,6 +20692,132 @@
       "stationuuid": "co-953",
       "name": "WOR FM Croosover BogotaLa radio que nunca duerme",
       "url": "http://stream.zeno.fm/um30vzk214zuv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-954",
+      "name": "AnimePOP! Online RadioSawanoHiroyuki[nZk], TOMORROW X TOGETHER - LEveL -English version- (TV size)",
+      "url": "https://animepop-radio.online:8000/radio.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-955",
+      "name": "Avivamiento - Aviva2 RadioAl aire con",
+      "url": "https://stream.avivamientoradio.net/radio/8000/radio.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-956",
+      "name": "Banca del Parque RadioSalsita y Son Cubano",
+      "url": "https://radiolatina.info/8142/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-957",
+      "name": "Coopiradio VirtualUnidos Contigo",
+      "url": "http://radio30.virtualtronics.com:8126/",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-958",
+      "name": "Emisora MarianaAL SON DE ACORDEONES",
+      "url": "http://stream.zeno.fm/3rg36r3x81zuv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-959",
+      "name": "Emisora Minuto de Dios BogotáVivir Mejor",
+      "url": "https://radio.minutodedios.co/bogota",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-960",
+      "name": "HJUT 106.9 FMInterludio",
+      "url": "https://radiohd2.streaminghd.co:7098/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-961",
+      "name": "ICCRadioMas conectados con Dios, la música y las noticias",
+      "url": "https://play8.tikast.com/proxy/iccradio?mp=/1",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-962",
+      "name": "La X Más MúsicaOne2Five",
+      "url": "https://s5.radio.co/s980fc5249/listen",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-963",
+      "name": "Musica RancheraZona Libre",
+      "url": "https://radio013.gt.gt/radio/8070/radio.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-964",
+      "name": "Planeta Radio ColombiaGirando al ritmo de tu vida",
+      "url": "https://planetaradio.co/envivo",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-965",
+      "name": "RADIO PRINCIPIOSKim Walker‐Smith - O Come O Come Emmanuel",
+      "url": "https://stream.zeno.fm/2n2gnisptyltv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-966",
+      "name": "Su Presencia RadioSu Presencia Worship - RESUCITÓ",
+      "url": "https://supresenciaradio.out.airtime.pro/supresenciaradio_a",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-967",
+      "name": "Tu 95.5 FMVive Tu Música",
+      "url": "https://stream20.usastreams.com:7094/stream",
       "country": "Colombia",
       "state": "Sin ciudad detectada",
       "tags": "Ciudad: Bogotá",
