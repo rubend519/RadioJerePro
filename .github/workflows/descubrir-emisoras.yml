@@ -2,10 +2,10 @@ name: Descubrir emisoras nuevas
 
 on:
   schedule:
-    # Todos los días a las 8:00 UTC (3:00 am hora Colombia). Para cada 48h,
-    # comenta esta línea y descomenta la de abajo.
-    - cron: '0 8 * * *'
-    # - cron: '0 8 */2 * *'
+    # Hasta 10 actualizaciones automaticas por mes, a las 3:00 am de Colombia.
+    # Dias 1, 4, 7, 10, 13, 16, 19, 22, 25 y 28: como maximo 150 creditos
+    # de produccion (10 x 15). Las ejecuciones manuales y otros cambios son extra.
+    - cron: '0 8 1,4,7,10,13,16,19,22,25,28 * *'
   workflow_dispatch: {}   # permite lanzarlo a mano con el botón "Run workflow"
 
 permissions:
