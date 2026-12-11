@@ -2,8 +2,8 @@
   "_meta": {
     "version": "1.0",
     "description": "Radio Jere Pro â€” emisoras curadas Colombia",
-    "last_updated": "2026-12-08",
-    "total": 1736,
+    "last_updated": "2026-12-11",
+    "total": 1764,
     "maintainer": "Radio Jere Pro Admin"
   },
   "stations": [
@@ -20818,6 +20818,258 @@
       "stationuuid": "co-967",
       "name": "Tu 95.5 FMVive Tu Música",
       "url": "https://stream20.usastreams.com:7094/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-968",
+      "name": "ASAll Sports",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/AS_COLAAC.aac?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5Njk1MDA4NiwiaXNzIjoidGlzcnYifQ.xME593R6fHENAK44ROKVaTFkOaFnNpvvGZc60R7NmwE",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-969",
+      "name": "AnimePOP! Online RadioHideki Naganuma & Teruhiko Nakagawa - The Concept of Love",
+      "url": "https://animepop-radio.online:8000/radio.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-970",
+      "name": "Avivamiento - Aviva2 RadioVolviendo a Casa",
+      "url": "https://stream.avivamientoradio.net/radio/8000/radio.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-971",
+      "name": "Banca del Parque RadioLa voz del Papa + Música Clásica + Salmos + Dramatizado",
+      "url": "https://radiolatina.info/8142/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-972",
+      "name": "Buena-StereoLos Mampanos del Vallenato",
+      "url": "https://panel.virtualtecnologe.com/listen/buena_stereo_/radio.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-973",
+      "name": "Bésame BogotáRegreso a Casa",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_BOGOTA.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5Njk1MDA2NCwiaXNzIjoidGlzcnYifQ.6k_94JZJldBWRIPXbckODq9udUoQ9G3FsxIfmJOFrU8",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Caracol Radio / W Radio / Bésame / Tropicana / LOS40 / Radioacktiva",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-974",
+      "name": "CMPlus Radio StreamClásicos del merengue",
+      "url": "https://sseg.us:2199/tunein/cmplusli.pls",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Tunja",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-975",
+      "name": "Caracol Radio BogotáHora 20",
+      "url": "https://tunein-live-f.cdnstream1.com/4436_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5Njk1MDA3NSwiaXNzIjoidGlzcnYifQ.V02R0j5MQ3pn4WzDQy3LcL7axepMXZ2CUqQORXk3gUs&aw_0_1st.skey=1796950075&lat=47.6109&lon=-122.3303&aw_0_1st.abtest=&aw_0_1st.stationId=s16182&aw_0_1st.premium=false&source=TuneIn&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g255&aw_0_1st.class=talk&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2ces&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.programId=p127651&aw_0_1st.affiliateIds=a40115%2ca40084%2ca40075%2ca39100&aw_0_1st.bandId=2&delivery=1",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Caracol Radio / W Radio / Bésame / Tropicana / LOS40 / Radioacktiva",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-976",
+      "name": "Caracol Radio TunjaHora 20",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CR_TUNJA.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5Njk1MDMxMiwiaXNzIjoidGlzcnYifQ.or8roQcltqNekxKloOxefAMvqwaAFx_Pe3gFn8AOB0g",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Tunja",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-977",
+      "name": "Dix FMReconexión Dix",
+      "url": "https://radio25.virtualtronics.com/proxy/dixfm?mp=/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-978",
+      "name": "Emisora MarianaCULTURA RELIGIOSA",
+      "url": "http://stream.zeno.fm/3rg36r3x81zuv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-979",
+      "name": "Emisora Minuto de Dios BogotáIglesia Discipula Misionera",
+      "url": "https://radio.minutodedios.co/bogota",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-980",
+      "name": "Escenario RadioMi Santafé",
+      "url": "https://icecast.teveo.com.co/escenario",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-981",
+      "name": "HJUT 106.9 FMUn refugio sonoro para una audiencia selecta.",
+      "url": "https://radiohd2.streaminghd.co:7098/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-982",
+      "name": "ITSA RadioControl Nocturno - Musical",
+      "url": "http://itsaradio.itsa.edu.co:8000/ITSARadio106.6.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Barranquilla",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-983",
+      "name": "Javeriana Estereo 91.9 BogotaJazz en Voz Propia",
+      "url": "https://radio06.cehis.net:9001/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-984",
+      "name": "Linda MusicaSmooth Night Lovers",
+      "url": "http://stream.zeno.fm/7fg6f1sw5ueuv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Barranquilla",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-985",
+      "name": "Musica RancheraTop 10 Libertad",
+      "url": "https://radio013.gt.gt/radio/8070/radio.mp3",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-986",
+      "name": "RADIO PRINCIPIOSGiovanni Gómez P. - Historia. Cuál es el origen del árbol de navidad (BITE0174)",
+      "url": "https://stream.zeno.fm/2n2gnisptyltv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-987",
+      "name": "REC Radio Electronica Colombiana100% Música electrónica",
+      "url": "http://play14.tikast.com:8687/",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-988",
+      "name": "Radio Latina OnlineEl Combo Nutibara - El Reboliático",
+      "url": "https://audioserverhd.com:8090/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Tunja",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-989",
+      "name": "RadioHitUn Golpe de Musica!",
+      "url": "https://radiohit.club/live/",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-990",
+      "name": "Radioacktiva BogotáEl Correo de la Noche",
+      "url": "https://playerservices.streamtheworld.com/pls/RADIO_ACTIVA.pls?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5Njk1MDA2OSwiaXNzIjoidGlzcnYifQ.zbDyNq4CchYbc6FeERwN1tVYq7BwLNwxxQs6Uh9N2eg",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Caracol Radio / W Radio / Bésame / Tropicana / LOS40 / Radioacktiva",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-991",
+      "name": "Su Presencia RadioThe Vamps - Hoping for Snow",
+      "url": "https://supresenciaradio.out.airtime.pro/supresenciaradio_a",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-992",
+      "name": "Tropicana ArmeniaCamino al barrio con Tropicana",
+      "url": "https://provisioning.streamtheworld.com/pls/TR_ARMENIA.pls?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5Njk1MDA3MiwiaXNzIjoidGlzcnYifQ.jM1Lb4nAd9wuXg6Uw0PDscO_x4SGZqrFL7sjKjyEkmo",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Caracol Radio / W Radio / Bésame / Tropicana / LOS40 / Radioacktiva",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-993",
+      "name": "Tu 95.5 FM﻿Glosa En la noche 04 Musi - ﻿Glosa En la noche 04 Musi",
+      "url": "https://stream20.usastreams.com:7094/stream",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Bogotá",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-994",
+      "name": "Universal StereoCae la Tarde",
+      "url": "http://stream.zeno.fm/zs01y0bv1reuv",
+      "country": "Colombia",
+      "state": "Sin ciudad detectada",
+      "tags": "Ciudad: Barranquilla",
+      "favicon": ""
+    },
+    {
+      "stationuuid": "co-995",
+      "name": "VideoGrafias OnlineLa Rokola Ranchera",
+      "url": "https://estructuraweb.com.co:2199/tunein/videografias.ram",
       "country": "Colombia",
       "state": "Sin ciudad detectada",
       "tags": "Ciudad: Bogotá",
